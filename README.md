@@ -44,7 +44,7 @@ pytest -q                     # 34 tests, no API key needed
 
 ## Results on the 10 sample packs
 
-The answer key (`data/expected_results.csv`) is made from the reading of `company-rules.md`
+The answer key (`data/expected_results.csv`) is made from the reading of `company-rules.md`.
 
 | Pack | Supplier | Expected | Main reason |
 |---|---|---|---|
@@ -60,7 +60,7 @@ The answer key (`data/expected_results.csv`) is made from the reading of `compan
 | 10 | Kushiyara Box | Reject | Delivery 60 days; VAT not shown separately |
 
 - **Rules + evidence check (hand-checked readings):** 10 / 10 correct.
-- **Full system with AI (openai/gpt-oss-120b on Groq): 10 / 10 correct decisions; 279 / 290 fields (96%) read correctly; about 14.5 s per document (3–43 s).
+- **Full system with AI (openai/gpt-oss-120b on Groq):** 10 / 10 correct decisions; 279 / 290 fields (96%) read correctly; about 14.5 s per document (3–43 s).
 
 
 ## Project layout
